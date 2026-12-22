@@ -12,7 +12,7 @@ I focus on identifying relevant partners, understanding what each side needs, op
 | --- | --- |
 | [Case studies](case-studies/) | Selected campaign and growth experience, with clear context and honest attribution |
 | [BD playbooks](playbooks/) | Repeatable approaches to prospecting, partner outreach, and community acquisition |
-| [Experience](experience/) | Selected projects and the scope of work I can discuss publicly |
+| [Experience](experience/) | Selected projects and the scope of work I can discuss publicly |\n| [BD dashboard](dashboard/) | An illustrative performance dashboard using fictional sample data |
 
 ## Focus areas
 
