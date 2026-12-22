@@ -2,6 +2,10 @@
 
 This page records the projects and engagements included in my Web3 BD portfolio. It distinguishes partner roles, acquisition engagements, campaign work, and broader business-development contributions.
 
+## Detailed project overview
+
+See [Selected Web3 Projects and BD Engagements](selected-projects.md) for a public summary of my responsibilities across YUBIT, Sai.fun, OKX, Blocktropolis, and MEXC.
+
 ## Confirmed scope currently documented
 
 ### YUBIT — BD Partner
